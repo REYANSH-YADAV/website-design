@@ -1,3 +1,5 @@
 # website-design
 ## Design Notes
 - Keep the interface calm and editorial.
+
+- Milestone 5: Refined spacing and motion cues for the landing page.
