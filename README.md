@@ -5,3 +5,5 @@
 - Milestone 5: Refined spacing and motion cues for the landing page.
 
 - Milestone 10: Refined spacing and motion cues for the landing page.
+
+- Milestone 15: Refined spacing and motion cues for the landing page.
