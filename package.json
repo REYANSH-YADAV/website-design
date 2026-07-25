@@ -1,0 +1,9 @@
+{
+  "name": "website-design",
+  "version": "1.0.0",
+  "description": "A small working website design project with frontend and backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
