@@ -257,3 +257,5 @@ h1 {
     min-height: auto;
   }
 }
+
+body { scroll-behavior: smooth; }
