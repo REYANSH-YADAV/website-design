@@ -19,3 +19,5 @@
 - Milestone 40: Refined spacing and motion cues for the landing page.
 
 - Milestone 45: Refined spacing and motion cues for the landing page.
+
+- Milestone 50: Refined spacing and motion cues for the landing page.
