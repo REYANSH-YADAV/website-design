@@ -37,3 +37,6 @@ A small working web project with a polished UI and a simple backend.
 - Milestone 45: Refined spacing and motion cues for the landing page.
 
 - Milestone 50: Refined spacing and motion cues for the landing page.
+
+## Small polish
+- Added a lighter footer accent and stronger button contrast.
