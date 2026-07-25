@@ -1,4 +1,20 @@
 # website-design
+
+A small working web project with a polished UI and a simple backend.
+
+## Run locally
+
+1. Install Node.js if needed.
+2. Start the server:
+   - npm start
+3. Open http://localhost:3000
+
+## What it includes
+
+- A responsive landing page UI
+- A backend API that serves project data
+- A contact form that submits to the server
+
 ## Design Notes
 - Keep the interface calm and editorial.
 
