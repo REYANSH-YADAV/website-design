@@ -1,12 +1,13 @@
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --bg: #07111f;
   --surface: #101c2e;
-  --surface-2: #18253b;
+  --surface-strong: #18253b;
   --text: #f7f9fd;
   --muted: #97a5bb;
   --accent: #63d2ff;
   --accent-2: #9b7cff;
+  --success: #6ee7b7;
 }
 
 * {
@@ -19,6 +20,10 @@ body {
   background: linear-gradient(135deg, var(--bg), #0f1e31);
   color: var(--text);
   line-height: 1.6;
+}
+
+a {
+  color: inherit;
 }
 
 img {
@@ -43,7 +48,6 @@ img {
 }
 
 .brand {
-  color: var(--text);
   text-decoration: none;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -87,10 +91,13 @@ h1 {
   margin: 0.3rem 0 1rem;
 }
 
-.hero-copy {
+.hero-copy,
+.section-copy,
+.card p,
+.stats span,
+.contact-form input,
+.contact-form textarea {
   color: var(--muted);
-  font-size: 1.05rem;
-  max-width: 620px;
 }
 
 .hero-actions {
@@ -106,9 +113,11 @@ h1 {
   justify-content: center;
   padding: 0.9rem 1.3rem;
   border-radius: 999px;
+  border: 0;
   text-decoration: none;
   font-weight: 600;
-  transition: transform 180ms ease, background 180ms ease;
+  cursor: pointer;
+  transition: transform 180ms ease;
 }
 
 .btn:hover {
@@ -123,19 +132,6 @@ h1 {
 .btn-secondary {
   color: var(--text);
   border: 1px solid rgba(255,255,255,0.15);
-}
-
-.progress-chip {
-  display: inline-flex;
-  margin-top: 0.9rem;
-  padding: 0.4rem 0.7rem;
-  border-radius: 999px;
-  background: rgba(99, 210, 255, 0.14);
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
 }
 
 .hero-card {
@@ -177,6 +173,12 @@ h1 {
   padding: 1.5rem;
 }
 
+.card strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -203,6 +205,33 @@ h1 {
 
 .contact {
   text-align: center;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0 auto;
+  max-width: 600px;
+  text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 0.9rem;
+  background: rgba(255,255,255,0.06);
+}
+
+.contact-form button {
+  justify-self: start;
+}
+
+.form-status {
+  min-height: 1.4rem;
+  color: var(--success);
+  margin: 0;
 }
 
 .footer {

@@ -3,14 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Studio North | Modern Web Design</title>
-    <meta name="description" content="A polished landing page for a creative web design studio." />
+    <title>Studio North | Product Design Studio</title>
+    <meta name="description" content="A working design studio website with a frontend UI and a simple backend API." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -18,75 +15,64 @@
       <nav class="nav container">
         <a class="brand" href="#">Studio North</a>
         <div class="nav-links">
-          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
+
       <div class="container hero-content">
         <div>
-          <p class="eyebrow">Brand-led digital experiences</p>
-          <h1>Beautiful websites for bold ideas.</h1>
+          <p class="eyebrow">Live web product studio</p>
+          <h1>Design systems that feel polished and useful.</h1>
           <p class="hero-copy">
-            We craft refined interfaces, thoughtful storytelling, and conversion-focused design systems.
+            We build responsive websites, thoughtful product flows, and small internal tools that actually ship.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Book a discovery call</a>
-            <a class="btn btn-secondary" href="#work">See our work</a>
+            <a class="btn btn-primary" href="#contact">Start a project</a>
+            <a class="btn btn-secondary" href="#projects">See recent work</a>
           </div>
         </div>
+
         <div class="hero-card">
-          <span class="card-label">Featured launch</span>
-          <h3>Northstar Finance</h3>
-          <p>Elevated product storytelling for a new fintech brand.</p>
-          <p class="progress-chip">Milestone 1</p>
+          <span class="card-label">Backend ready</span>
+          <h3>Fast launch kit</h3>
+          <p>From portfolio content to lead capture, the app now responds with real data and messages.</p>
         </div>
       </div>
     </header>
 
     <main>
-      <section id="work" class="section container">
+      <section id="projects" class="section container">
         <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2>Designs that feel effortless and memorable.</h2>
+          <p class="eyebrow">Recent launches</p>
+          <h2>Projects served directly by the backend.</h2>
+          <p class="section-copy">The cards below are loaded from a live API endpoint so the UI and data layer work together.</p>
         </div>
-        <div class="cards">
-          <article class="card">
-            <h3>Nova Labs</h3>
-            <p>Immersive education platform with a calm, modern experience.</p>
-          </article>
-          <article class="card">
-            <h3>Atlas Health</h3>
-            <p>Accessible product design for a next-generation health brand.</p>
-          </article>
-          <article class="card">
-            <h3>River Studio</h3>
-            <p>Editorial-inspired portfolio built for ambitious creatives.</p>
-          </article>
-        </div>
+        <div id="projectsGrid" class="cards"></div>
       </section>
 
       <section id="about" class="section muted-section">
         <div class="container about-grid">
           <div>
-            <p class="eyebrow">Approach</p>
-            <h2>Strategy, motion, and pixel-perfect polish.</h2>
+            <p class="eyebrow">How it works</p>
+            <h2>A lightweight stack with real functionality.</h2>
             <p>
-              Every project blends layout, interaction, and messaging to create a cohesive digital presence.
+              The frontend renders the experience while the backend exposes project data and accepts contact form submissions.
             </p>
           </div>
           <div class="stats">
             <div>
-              <strong>12+</strong>
-              <span>years shaping brands</span>
+              <strong>3</strong>
+              <span>working API routes</span>
             </div>
             <div>
-              <strong>48</strong>
-              <span>launches delivered</span>
+              <strong>100%</strong>
+              <span>client-side form handling</span>
             </div>
             <div>
-              <strong>96%</strong>
-              <span>client satisfaction</span>
+              <strong>1</strong>
+              <span>small Node server</span>
             </div>
           </div>
         </div>
@@ -94,17 +80,24 @@
 
       <section id="contact" class="section container contact">
         <div class="section-heading">
-          <p class="eyebrow">Let’s build</p>
-          <h2>Ready to launch an experience your audience will remember?</h2>
+          <p class="eyebrow">Contact us</p>
+          <h2>Send a message and it will be accepted by the backend.</h2>
         </div>
-        <a class="btn btn-primary" href="mailto:hello@studionorth.com">hello@studionorth.com</a>
+
+        <form id="contactForm" class="contact-form">
+          <input required type="text" name="name" placeholder="Your name" />
+          <input required type="email" name="email" placeholder="Your email" />
+          <textarea required name="message" rows="4" placeholder="Tell us about your idea"></textarea>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
       </section>
     </main>
 
     <footer class="footer">
       <div class="container footer-content">
         <span>© <span id="year"></span> Studio North</span>
-        <span>Designed for modern brands.</span>
+        <span>Built with a working frontend and backend.</span>
       </div>
     </footer>
 
